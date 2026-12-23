@@ -4,7 +4,7 @@ def add_items():
     while True:
         item = input("What do you want to buy? ")
         price = float(input("Price: $"))
-        quantity = int(input("How many? "))
+        quantity = int(input("How many???? "))
 
         cart.append([item, price, quantity])
 
