@@ -4,7 +4,7 @@ import random
 print("Rock Paper Scissors!")
 print("---------------------")
 
-user = input("Enter rock, paper, or scissors: ")
+user = input("Enterrrr rock, paper, or scissors: ")
 
 choices = ["rock", "paper", "scissors"]
 computer = random.choice(choices)

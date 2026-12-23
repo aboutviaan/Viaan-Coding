@@ -16,7 +16,7 @@ def generate_weather():
     print("--------------------")
     print("Weather Report")
     print("--------------------")
-    print("Temperature:", temperature, "°F")
+    print("Temperatureeeeeee:", temperature, "°F")
     print("Humidity:", humidity, "%")
     print("Wind Speed:", wind_speed, "mph")
     print("Status:", status)

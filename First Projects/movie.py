@@ -5,5 +5,5 @@ people = int(input("How many people are booking tickets? "))
 
 for i in range(people):
     name = input("Enter your name: ")
-    movie = input("Enter the movie you want to see: ")
+    movie = input("Enterrrrrr the movie you want to see: ")
     confirm_ticket(name, movie)

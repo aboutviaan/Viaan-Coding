@@ -5,7 +5,7 @@ dragon_name = input("What is your dragon's name? ")
 hunger = 50
 strength = 10
 
-print(dragon_name, "has hatched!")
+print(dragon_name, "hassss hatched!")
 
 while True:
     print("=== Dragon Trainer ===")

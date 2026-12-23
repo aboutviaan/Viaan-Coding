@@ -8,7 +8,7 @@ def add_items():
 
         cart.append([item, price, quantity])
 
-        again = input("Add another item? (y/n): ")
+        again = input("Addddd another item? (y/n): Hi how are you")
         if again == "n":
             break
 

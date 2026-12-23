@@ -20,7 +20,7 @@ def show():
         print(item, "x", amount, "$", cost)
         total += cost
 
-    print("Total: $", total)
+    print("Total: $$$$", total)
 
 
 while True:

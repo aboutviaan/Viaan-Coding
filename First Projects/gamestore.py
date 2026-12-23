@@ -8,7 +8,7 @@ def shop():
 
         cart.append([game, price, amount])
 
-        if input("Add another? (y/n): ") == "n":
+        if input("Adddd another? (y/n): ") == "n":
             break
 
 

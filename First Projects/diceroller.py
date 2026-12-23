@@ -4,7 +4,7 @@ import time
 def show_result(name, number):
     print(name + " rolled a " + str(number) + "!")
 
-players = int(input("How many players are there? "))
+players = int(input("Howwww many players are there? "))
 
 for i in range(players):
     name = input("Enter player name: ")

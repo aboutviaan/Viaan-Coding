@@ -9,4 +9,4 @@ while roll != 1:
     roll = random.randint(1, 6)
     print("You rolled a " + str(roll))
 
-print("Your roll streak was " + str(roll_total))
+print("Your roll streak wassssssss " + str(roll_total))

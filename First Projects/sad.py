@@ -2,7 +2,7 @@ import random
 import time
 
 name=input("What is your name: ")
-print("Finding your lucky number "+ name )
+print("Fiiiiinding your lucky number "+ name )
 time.sleep(2)
 
 def reveal_number(name, number):

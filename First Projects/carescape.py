@@ -5,7 +5,7 @@ health = 50
 while True:
 
     if health <= 0:
-        print(" You got eaten by zombies!")
+        print(" You got eaten by zombiessssssss!")
         print("GAME OVER")
         break
 

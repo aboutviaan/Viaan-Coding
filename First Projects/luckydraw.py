@@ -4,7 +4,7 @@ import time
 players = []
 
 while True:
-    name = input("Add a player or type done to stop: ")
+    name = input("Adddd a player or type done to stop: ")
     if name == "done":
         break
     else:

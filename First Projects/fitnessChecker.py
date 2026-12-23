@@ -2,7 +2,7 @@ goal = int(input("Enter your daily step goal: "))
 
 total = 0
 
-for i in range(1, 8):
+for i in range(1, 9):
     steps = int(input("Day " + str(i) + " - Enter your steps: "))
     total = total + steps
     
@@ -12,4 +12,4 @@ for i in range(1, 8):
         difference = goal - steps
         print("You are " + str(difference) + " steps short of your goal!")
 
-print("Your weekly total is " + str(total) + " steps!")
+print("Yourrr weekly total is " + str(total) + " steps!")

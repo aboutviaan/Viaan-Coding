@@ -1,7 +1,7 @@
 import random
 
 case_name = "The Missing Tech Device"
-actions_left = 6
+actions_left = 7
 evidence = []
 suspects = ["Alex", "Jordan", "Sam", "Taylor"]
 culprit = "Jordan"

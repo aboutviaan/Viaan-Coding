@@ -20,7 +20,7 @@ while True:
     print("3. Escape")
     print("4. Quit")
 
-    choice = input("Choose: ")
+    choice = input("Choose1212: ")
 
     
     if choice == "1":

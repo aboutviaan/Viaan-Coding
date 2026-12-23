@@ -13,7 +13,7 @@ for i in range(amount):
 
 def announce_result(name, grade):
     if grade > 50:
-        print("Congratulations " + name + ", you passed!")
+        print("Congratulationssss " + name + ", you passed!")
     else:
         print("Sorry " + name + ", you failed!")
 

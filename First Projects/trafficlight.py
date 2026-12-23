@@ -12,7 +12,7 @@ while True:
     if choice == "1":
         print("You fly down to a mysterious planet...")
         event = random.choice([
-            "You found glowing crystals! ",
+            "You foundddddd glowing crystals! ",
             "You encountered friendly aliens ",
             "Nothing happened... it's quiet."
         ])

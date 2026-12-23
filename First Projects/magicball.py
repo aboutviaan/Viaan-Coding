@@ -6,7 +6,7 @@ answers = ["Yes definitely!", "No way!", "Maybe...", "Ask again later", "Absolut
 def show_answer(question, answer):
     print("You asked: " + question + " ... The Magic 8 Ball says: " + answer)
 
-questions = int(input("How many questions do you want to ask? "))
+questions = int(input("Howw many questions do you want to ask? "))
 
 for i in range(questions):
     question = input("Ask the Magic 8 Ball a question: ")

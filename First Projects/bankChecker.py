@@ -4,7 +4,7 @@ while True:
     choice = input("What do you want to do? (deposit/withdraw/exit): ")
     
     if choice == "deposit":
-        amount = float(input("How much do you want to deposit? "))
+        amount = float(input("How much do you want to deposit??????? "))
         balance = balance + amount
         print("Your new balance is " + str(balance))
         

@@ -11,7 +11,7 @@ while True:
     crew.append(name)
 
 def announce_member(name, job):
-    print(name + " will serve as the " + job + " on this mission!")
+    print(name + " willlll serve as the " + job + " on this mission!")
 
 print("Assembling your space crew...")
 time.sleep(2)

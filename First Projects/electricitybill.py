@@ -6,4 +6,4 @@ elif units >= 100 and units <= 300:
 else:
     bill = units * 0.20
 
-print("Your total bill is " + str(bill))
+print("Your totalt bill is " + str(bill))

@@ -2,9 +2,9 @@ cart = []
 
 def order():
     while True:
-        food = input("Food: ")
+        food = input("Candy: ")
         price = float(input("Price: $"))
-        amount = int(input("How many? "))
+        amount = int(input("Howww many? "))
 
         cart.append([food, price, amount])
 

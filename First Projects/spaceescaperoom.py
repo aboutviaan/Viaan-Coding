@@ -8,7 +8,7 @@ while True:
     print("1. Search room")
     print("2. Hack door")
     print("3. Check oxygen")
-    print("4. Quit")
+    print("4. Quitttt")
 
     
     oxygen -= 5

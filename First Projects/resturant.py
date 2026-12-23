@@ -5,5 +5,5 @@ customers = int(input("How many customers are there? "))
 
 for i in range(customers):
     customer_name = input("Enter one of the customer's name: ")
-    food = input("Enter food order: ")
+    food = input("Enterrrr food order: ")
     confirm_order(customer_name, food)  
